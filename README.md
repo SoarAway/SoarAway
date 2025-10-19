@@ -2,7 +2,7 @@
 <h3 align="center">Learning in progress....</h3>
 
 <h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="left"> www.linkedin.com/in/ashley-chan-li-ling 
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
