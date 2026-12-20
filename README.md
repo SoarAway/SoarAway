@@ -54,6 +54,12 @@
 | Vision & evaluation | Python · OpenCV |
 | Web & testing | TypeScript · React · Supabase · Playwright |
 
-I’ve also contributed to the Yes Shop Android app, working on dealer notifications and device-financing eligibility flows.
+### 📊 GitHub activity
+
+![SoarAway GitHub stats](https://www.gitskins.com/api/section/stats?username=SoarAway&theme=github-dark&style=aura)
+
+![SoarAway contribution heatmap](https://www.gitskins.com/api/section/heatmap?username=SoarAway&theme=github-dark&style=aura)
+
+[View my GitHub activity](https://github.com/SoarAway)
 
 <sub>Offline: probably out shooting film. The camera on the shelf is a clue.</sub>
