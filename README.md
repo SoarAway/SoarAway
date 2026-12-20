@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SoarAway/donki-wonki">Featured project</a> ·
-  <a href="https://github.com/SoarAway?tab=repositories">Repositories</a> ·
-  <a href="https://www.linkedin.com/in/ashley-chan-li-ling">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/ashley-chan-li-ling">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="Connect with Ashley on LinkedIn" width="140" />
+  </a>
 </p>
 
 ---
