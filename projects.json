@@ -1,0 +1,40 @@
+{
+  "username": "SoarAway",
+  "projects": [
+    {
+      "id": "safesend",
+      "repo": "Bonk1211/SafeSend-TnGD-FinHack-2026",
+      "title": "SafeSend",
+      "description": "A FinHack prototype for wallet-transfer scam prevention and fraud operations.",
+      "credit": "Team contribution"
+    },
+    {
+      "id": "darwin",
+      "repo": "Bonk1211/Darwin",
+      "title": "Darwin Engine",
+      "description": "An adaptive 3D adventure with AI-generated encounters and an evolution monitor.",
+      "credit": "Team contribution"
+    },
+    {
+      "id": "trendlah",
+      "repo": "JiaLe331/trendlah",
+      "title": "TrendLah",
+      "description": "A Malaysia research desk for search-interest signals and cited web context.",
+      "credit": "Team contribution"
+    },
+    {
+      "id": "imaginehack",
+      "repo": "YawnBear/imaginehack2026",
+      "title": "SafeCloud",
+      "description": "A cloud operations prototype for security, energy, and cost recommendations.",
+      "credit": "Team contribution"
+    },
+    {
+      "id": "on-the-way",
+      "repo": "SoarAway/donki-wonki",
+      "title": "On The Way",
+      "description": "A Klang Valley rail companion that turns early disruption reports into route alerts.",
+      "credit": "Team contribution"
+    }
+  ]
+}

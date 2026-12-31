@@ -2,51 +2,29 @@
 
 <h1 align="center">SoarAway Studio</h1>
 
-<p align="center">
-  <b>Hi, I’m Ashley.</b><br />
-  I build Android apps and AI prototypes, and like figuring out where they break.
-</p>
+<img src="./assets/about.svg" width="100%" alt="About Ashley: I build Android apps and AI prototypes, and like figuring out where they break. Original pixel penguin portrait." />
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ashley-chan-li-ling">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="Connect with Ashley on LinkedIn" width="140" />
-  </a>
-</p>
+<p align="center"><a href="https://www.linkedin.com/in/ashley-chan-li-ling"><img src="./assets/linkedin.svg" alt="Connect with Ashley on LinkedIn" width="148" height="36" /></a></p>
+
+<img src="./assets/stats.svg" width="100%" alt="VERIFIED PROJECTS: 5 / 5; FEATURED REPO STARS: 1; PUBLIC REPOSITORIES: 7; FOLLOWERS: 1. Repository stars are project totals, including team projects." />
 
 ---
 
-### 📂 Project shelf
+### Project shelf
 
+Projects I’ve contributed to with others. Repository ownership is credited on each card; no specific role or sole authorship is implied.
+
+<!-- PROJECTS:START -->
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <samp>01 / TRANSIT</samp>
-      <h3>🚆 On The Way</h3>
-      <p>A commute companion that turns early reports of rail disruptions into alerts for affected Klang Valley routes.</p>
-      <a href="https://github.com/SoarAway/donki-wonki"><b>View repository →</b></a>
-    </td>
-    <td width="50%" valign="top">
-      <samp>02 / WEB</samp>
-      <h3>🌌 Ashley’s World</h3>
-      <p>A personal portfolio with an interactive galaxy to explore my projects, skills, and interests.</p>
-      <a href="https://github.com/SoarAway/my-portfolio"><b>View repository →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <samp>03 / COMPUTER VISION</samp>
-      <h3>📷 FixMate</h3>
-      <p>A mobile prototype for troubleshooting household repairs from a photo. It can ask for a clearer shot when there isn’t enough detail to make a call.</p>
-    </td>
-    <td width="50%" valign="top">
-      <samp>04 / PERSONAL TOOLS</samp>
-      <h3>🗂️ Idea Dump</h3>
-      <p>A personal web app for capturing ideas, with tools like a price checker that compares different pack sizes and bundles by cost per 100 mL.</p>
-    </td>
-  </tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Bonk1211/SafeSend-TnGD-FinHack-2026"><img src="./assets/safesend.svg" alt="SafeSend. Bonk1211/SafeSend-TnGD-FinHack-2026. A FinHack prototype for wallet-transfer scam prevention and fraud operations. Team contribution. Stars: 1. Pushed: 2026-12-15. Language labels show repository byte share, not proficiency. Snapshot 2026-12-20T17:27:20+00:00." width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/Bonk1211/Darwin"><img src="./assets/darwin.svg" alt="Darwin Engine. Bonk1211/Darwin. An adaptive 3D adventure with AI-generated encounters and an evolution monitor. Team contribution. Stars: 0. Pushed: 2026-12-05. Language labels show repository byte share, not proficiency. Snapshot 2026-12-20T17:27:20+00:00." width="100%" /></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/JiaLe331/trendlah"><img src="./assets/trendlah.svg" alt="TrendLah. JiaLe331/trendlah. A Malaysia research desk for search-interest signals and cited web context. Team contribution. Stars: 0. Pushed: 2026-07-24. Language labels show repository byte share, not proficiency. Snapshot 2026-12-20T17:27:20+00:00." width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/YawnBear/imaginehack2026"><img src="./assets/imaginehack.svg" alt="SafeCloud. YawnBear/imaginehack2026. A cloud operations prototype for security, energy, and cost recommendations. Team contribution. Stars: 0. Pushed: 2026-06-21. Language labels show repository byte share, not proficiency. Snapshot 2026-12-20T17:27:20+00:00." width="100%" /></a></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/SoarAway/donki-wonki"><img src="./assets/on-the-way.svg" alt="On The Way. SoarAway/donki-wonki. A Klang Valley rail companion that turns early disruption reports into route alerts. Team contribution. Stars: 0. Pushed: 2026-02-28. Language labels show repository byte share, not proficiency. Snapshot 2026-12-20T17:27:20+00:00." width="100%" /></a></td></tr>
 </table>
+<!-- PROJECTS:END -->
 
-### 🛠️ On my workbench
+Language labels show repository language **byte share**, not progress or proficiency. Stars belong to each repository; “pushed” is its latest push date in UTC.
+
+### On my workbench
 
 | Area | Tools |
 | --- | --- |
@@ -54,12 +32,12 @@
 | Vision & evaluation | Python · OpenCV |
 | Web & testing | TypeScript · React · Supabase · Playwright |
 
-### 📊 GitHub activity
+### GitHub activity
 
-![SoarAway GitHub stats](https://www.gitskins.com/api/section/stats?username=SoarAway&theme=github-dark&style=aura)
+<img src="./assets/activity.svg" width="100%" alt="28 public events returned across 12 dates from 2026-11-21 to 2026-12-20. At most 300 recent public events. Not a complete contribution calendar. Empty dates mean no returned events." />
 
-![SoarAway contribution heatmap](https://www.gitskins.com/api/section/heatmap?username=SoarAway&theme=github-dark&style=aura)
+This heatmap counts public **events**, not commits or contributions. GitHub returns at most 300 events within 30 days and may lag by up to six hours. An empty day means no events were returned for that date. Unavailable data is labeled, never replaced by sample numbers.
 
-[View my GitHub activity](https://github.com/SoarAway)
+[View my GitHub activity](https://github.com/SoarAway?tab=overview)
 
 <sub>Offline: probably out shooting film. The camera on the shelf is a clue.</sub>
