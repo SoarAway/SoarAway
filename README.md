@@ -12,8 +12,6 @@
 
 ### Project shelf
 
-Projects I’ve contributed to with others. Repository ownership is credited on each card; no specific role or sole authorship is implied.
-
 <!-- PROJECTS:START -->
 <table>
 <tr><td width="50%" valign="top"><a href="https://github.com/Bonk1211/SafeSend-TnGD-FinHack-2026"><img src="./assets/safesend.svg" alt="SafeSend. Bonk1211/SafeSend-TnGD-FinHack-2026. A FinHack prototype for wallet-transfer scam prevention and fraud operations. Team contribution. Stars: 1. Pushed: 2026-12-15. Language labels show repository byte share, not proficiency. Snapshot 2026-12-20T17:27:20+00:00." width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/Bonk1211/Darwin"><img src="./assets/darwin.svg" alt="Darwin Engine. Bonk1211/Darwin. An adaptive 3D adventure with AI-generated encounters and an evolution monitor. Team contribution. Stars: 0. Pushed: 2026-12-05. Language labels show repository byte share, not proficiency. Snapshot 2026-12-20T17:27:20+00:00." width="100%" /></a></td></tr>
@@ -21,8 +19,6 @@ Projects I’ve contributed to with others. Repository ownership is credited on 
 <tr><td width="50%" valign="top"><a href="https://github.com/SoarAway/donki-wonki"><img src="./assets/on-the-way.svg" alt="On The Way. SoarAway/donki-wonki. A Klang Valley rail companion that turns early disruption reports into route alerts. Team contribution. Stars: 0. Pushed: 2026-02-28. Language labels show repository byte share, not proficiency. Snapshot 2026-12-20T17:27:20+00:00." width="100%" /></a></td></tr>
 </table>
 <!-- PROJECTS:END -->
-
-Language labels show repository language **byte share**, not progress or proficiency. Stars belong to each repository; “pushed” is its latest push date in UTC.
 
 ### On my workbench
 
